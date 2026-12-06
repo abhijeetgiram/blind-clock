@@ -2,9 +2,9 @@
 
 A minimalist internal time-sense game built with **React Native, Expo, and TypeScript**. Tap to start, watch the timer fade away after `1.00s`, and stop the clock purely by feel as close to the target millisecond as possible.
 
-<p align="center">
-  <img src="./docs/screenshot.jpg" alt="Blind Clock Gameplay Screenshot" width="280" />
-</p>
+| 1. Ready (`IDLE`) | 2. Counting (`0.45s`) | 3. Blind (`> 1.00s`) | 4. Reveal (`RESULT`) |
+| :---: | :---: | :---: | :---: |
+| <img src="./docs/01-screenshot.jpg" width="190" alt="Idle screen" /> | <img src="./docs/02-screenshot.jpg" width="190" alt="Live timer counting" /> | <img src="./docs/03-screenshot.jpg" width="190" alt="Timer faded out" /> | <img src="./docs/04-screenshot.jpg" width="190" alt="Result delta screen" /> |
 
 ## Features
 
@@ -18,6 +18,12 @@ A minimalist internal time-sense game built with **React Native, Expo, and TypeS
 - **React Native New Architecture & Hermes:** Built on Expo's modern runtime with JSI, Fabric, TurboModules, Codegen, and Hermes enabled out of the box.
 - **Decoupled Architecture:** Pure TypeScript game logic (`src/engine/`) and storage wrappers (`src/storage/`) are separated from the React Native UI state machine (`IDLE → RUNNING → RESULT`).
 - **Play Store Release Pipeline:** Configured for EAS Build (`.apk` preview builds and signed `.aab` production bundles), Google Play App Signing, and structured `version` / `versionCode` releases.
+
+## Daily 5 Mode
+
+| Round 1 Target | Round 1 Result | Round 2 Progression | Daily Summary |
+| :---: | :---: | :---: | :---: |
+| <img src="./docs/05-screenshot.jpg" width="190" alt="Daily 5 Round 1" /> | <img src="./docs/06-screenshot.jpg" width="190" alt="Daily 5 Round 1 Result" /> | <img src="./docs/07-screenshot.jpg" width="190" alt="Daily 5 Round 2" /> | <img src="./docs/08-screenshot.jpg" width="190" alt="Daily 5 Summary" /> |
 
 ## Project Structure
 
