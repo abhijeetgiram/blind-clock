@@ -39,3 +39,11 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*service-account*.json
