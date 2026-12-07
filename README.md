@@ -42,3 +42,9 @@ blind-clock/
     │   └── statsStorage.ts  # AsyncStorage wrapper for best delta & daily records
     └── screens/
         └── GameScreen.tsx   # Game state machine, Reanimated fade & haptics
+```
+
+## Releases & Privacy
+
+- **Release History:** See [CHANGELOG.md](./CHANGELOG.md) for versioned release notes (`version` / `versionCode` history).
+- **Privacy Policy:** Blind Clock runs 100% offline and collects no personal data. Read the full [Privacy Policy](./PRIVACY.md).
